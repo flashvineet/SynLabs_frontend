@@ -59,7 +59,7 @@ function UserForm({ user, onSubmit, onCancel, title }) {
                 className="form-input"
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="John Doe"
+                placeholder="full name"
               />
             </div>
 
@@ -72,7 +72,7 @@ function UserForm({ user, onSubmit, onCancel, title }) {
                 className="form-input"
                 value={formData.username}
                 onChange={handleChange}
-                placeholder="johnd123"
+                placeholder="name123"
               />
             </div>
 
@@ -87,7 +87,7 @@ function UserForm({ user, onSubmit, onCancel, title }) {
                 className="form-input"
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="john@example.com"
+                placeholder="name@example.com"
               />
             </div>
 
